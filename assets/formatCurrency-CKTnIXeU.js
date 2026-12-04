@@ -1,0 +1,1 @@
+function e(e){let t=(typeof e==`number`&&!isNaN(e)?e:0)/100;return new Intl.NumberFormat(`pt-BR`,{style:`currency`,currency:`BRL`,minimumFractionDigits:2,maximumFractionDigits:2}).format(t)}export{e as t};
