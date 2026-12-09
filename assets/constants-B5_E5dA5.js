@@ -1,1 +1,0 @@
-var e=`America/Maceio`;export{e as t};
